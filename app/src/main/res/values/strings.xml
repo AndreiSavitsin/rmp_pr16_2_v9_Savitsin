@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">rmp_pr16_2_v9_Savitsin</string>
+    <string name="select">Выберите город:</string>
+    <string-array name="cities_array">
+        <item>Екатеринбург</item>
+        <item>Санкт-Петербург</item>
+        <item>Москва</item>
+        <item>Лос-Анджелес</item>
+        <item>Калининград</item>
+    </string-array>
+    <string name="enter">Введите температура для города:</string>
+    <string name="add">Добавить</string>
+    <string name="yourCity">Город:</string>
+    <string name="yourTemperature">Температура:</string>
+    <string name="back">Назад</string>
+    <string name="reset">Сбросить</string>
+</resources>
